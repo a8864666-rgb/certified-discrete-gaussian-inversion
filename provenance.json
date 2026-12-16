@@ -1,0 +1,9 @@
+{
+  "python": "3.12.16",
+  "python_flint": "0.9.0",
+  "FLINT": "3.6.0",
+  "date": "2026-12-10",
+  "purpose": "correctness and finite-precision termination bridge; no timing comparisons",
+  "reference_source": "discrete_gaussian_residual_gate_20261209/results.json, arm=newton_seed_posthoc",
+  "global_certificate_source": "discrete_gaussian_global_residual_20261209"
+}

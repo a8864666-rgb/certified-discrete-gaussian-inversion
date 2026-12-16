@@ -1,0 +1,14 @@
+{
+  "global_summary_threshold_cases": [
+    {
+      "field": "A_upper",
+      "rejected": true
+    },
+    {
+      "field": "B_upper",
+      "rejected": true
+    }
+  ],
+  "uncertain_input_invalid_bits_rejected": 4,
+  "optimized_python_verification_refused": true
+}

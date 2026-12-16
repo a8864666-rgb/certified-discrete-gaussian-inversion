@@ -1,0 +1,31 @@
+{
+  "status": "audited; specified claims passed; independent arithmetic checks and full reproduction completed",
+  "sensitivity_bounds_confirmed": 10,
+  "independent_sensitivity_cells": 256,
+  "independent_endpoint_cells": 256,
+  "exact_finite_map_identities": 144,
+  "exact_endpoint_identities": 16,
+  "exact_log_reference_containments": 56,
+  "long_gap_IO_fixed_and_tested_exponent": 16384,
+  "original_regression_pipeline_passed": true,
+  "manuscript_modified": false,
+  "recommended_main_text": [
+    "uniform sensitivity",
+    "rectangular input uncertainty",
+    "deterministic output-width obstruction"
+  ],
+  "recommended_conditional_theorem": "preset fractional precision for a specified graph, integer b from 1 to 1024",
+  "experimental_only": [
+    "timing comparisons",
+    "empirical raw-variance retry settings",
+    "negative checker tests"
+  ],
+  "endpoint_result": "mathematical checks passed; separate scope or appendix advised",
+  "not_established": [
+    "global literature priority",
+    "optimal precision",
+    "full bit complexity",
+    "complete mean coverage",
+    "proof assistant formalization"
+  ]
+}

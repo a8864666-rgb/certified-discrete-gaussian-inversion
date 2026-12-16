@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-16",
+  "status": "complete integrated application revision, not submitted",
+  "original_validation_cases": 235,
+  "new_kinetic_inputs": 16,
+  "distinct_finite_roots_independently_checked": 16,
+  "negative_finite_box_rejected": true,
+  "largest_finite_collision_relative_gap_defect_bound": "[9.09447803769963348120104566145778454939529417766099423755191136691186986796348965552613856043218785917644405748559715067398906968284275010946358550964913703863844725300709901277000000881274220e-111 +/- 4.19e-304]",
+  "finite_max_refinement_steps": 3,
+  "synthetic_charge_cases": 14,
+  "wider_uncertainty_rectangles_certified": 13,
+  "wider_uncertainty_rectangles_rejected_outside_domain": 1,
+  "charge_sample_plans_verified_joint_failure_bound_below": 0.05,
+  "actual_random_sampling_performed": false,
+  "binary64_examples": 20,
+  "nonpositive_variance_subtraction_gaps": 8,
+  "full_extension_audit_rerun_passed": true,
+  "main_core_proof_preserved_byte_for_byte": true,
+  "main_tex_sha256": "dfc79c0205f0bdae3aecf4376e6e1fcd201dd6ae377ce1d123dff6afb28139b0",
+  "pdf_sha256": "e6965bd61ea62f15232191c5f1336d43990bba3e1601b2ab53c166004b62580c",
+  "manuscript_checks": {
+    "pages": 22,
+    "unresolved_references": [],
+    "missing_bibliography": [],
+    "duplicate_labels": [],
+    "overfull_warnings": 0,
+    "undefined_reference_warning": false,
+    "contains_wider_uncertainty_and_Chebyshev": true,
+    "application_root_checks": {
+      "certificates_checked": 16,
+      "arithmetic_bits": 640,
+      "shifted_wrong_box_rejected": true,
+      "model": "finite uniform stencil [-3,4]; no infinite-tail approximation"
+    }
+  },
+  "limits": [
+    "all new application inputs synthetic",
+    "BGK homogeneous collision only, constant uniform weights",
+    "no experimental charge-moment fit",
+    "no universal speed superiority",
+    "no all-mean-domain theorem",
+    "no total bit complexity theorem",
+    "target journal not chosen"
+  ]
+}

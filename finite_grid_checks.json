@@ -1,0 +1,6 @@
+{
+  "certificates_checked": 16,
+  "arithmetic_bits": 640,
+  "shifted_wrong_box_rejected": true,
+  "model": "finite uniform stencil [-3,4]; no infinite-tail approximation"
+}

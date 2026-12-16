@@ -1,0 +1,20 @@
+{
+  "status": "completed bounded independent extension study; human mathematical review still required",
+  "sensitivity_cells": 256,
+  "central_precision_bits_domain": [
+    1,
+    1024
+  ],
+  "full_preset_crosscheck_cases": 34,
+  "additional_low_bit_boundary_cases": 6,
+  "exact_graph_probes": 240,
+  "mutation_rejections": 5,
+  "uncertainty_examples": 3,
+  "endpoint_cover_cells": 256,
+  "endpoint_forward_cases": 9,
+  "comparison_configurations": 48,
+  "original_manuscript_modified": false,
+  "global_priority_established": false,
+  "full_bit_complexity_established": false,
+  "all_mean_domain_covered": false
+}

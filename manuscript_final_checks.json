@@ -1,0 +1,15 @@
+{
+  "pages": 22,
+  "unresolved_references": [],
+  "missing_bibliography": [],
+  "duplicate_labels": [],
+  "overfull_warnings": 0,
+  "undefined_reference_warning": false,
+  "contains_wider_uncertainty_and_Chebyshev": true,
+  "application_root_checks": {
+    "certificates_checked": 16,
+    "arithmetic_bits": 640,
+    "shifted_wrong_box_rejected": true,
+    "model": "finite uniform stencil [-3,4]; no infinite-tail approximation"
+  }
+}

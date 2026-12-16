@@ -1,0 +1,44 @@
+[
+  {
+    "name": "tail_Rd",
+    "lhs": "2199023255552/4581298449",
+    "rhs": "481",
+    "strict": true
+  },
+  {
+    "name": "nonzero_residual",
+    "lhs": "-14941/24576",
+    "rhs": "0",
+    "strict": true
+  },
+  {
+    "name": "self_map_fraction",
+    "lhs": "9/16",
+    "rhs": "1",
+    "strict": true
+  },
+  {
+    "name": "t_domain",
+    "lhs": "1/4",
+    "rhs": "253/768",
+    "strict": true
+  },
+  {
+    "name": "s_domain",
+    "lhs": "1/8",
+    "rhs": "41/224",
+    "strict": true
+  },
+  {
+    "name": "upper_t_domain",
+    "lhs": "769/256",
+    "rhs": "4",
+    "strict": true
+  },
+  {
+    "name": "upper_s_domain",
+    "lhs": "17/32",
+    "rhs": "1",
+    "strict": true
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "all_pass": true,
+  "cases": 235,
+  "regression_cases": 216,
+  "stress_cases": 19,
+  "reference_overlaps": 216,
+  "exact_rational_formula_checks": 18,
+  "forward_moment_consistency_checks": 235,
+  "zero_step_cases": 69,
+  "max_accepted_steps": 256,
+  "all_within_step_cap": true,
+  "working_bits": [
+    96,
+    112,
+    128,
+    192,
+    256,
+    288,
+    512,
+    544,
+    1024,
+    2048
+  ],
+  "max_map_precision_doublings": 5,
+  "max_output_precision_doublings": 0,
+  "pairs": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    12
+  ]
+}

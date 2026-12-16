@@ -1,0 +1,13 @@
+{
+  "source": "Hessen (2025), Table 1",
+  "doi": "10.1016/j.jspi.2024.106243",
+  "sample_size": 4329,
+  "mean": "9549/481",
+  "variance": "140408074/2082249",
+  "integer_shift": 19,
+  "fractional_mean": "410/481",
+  "variance_gap_after_shift": "291364/4329",
+  "gap_decimal": 67.3051513051513,
+  "within_certified_region": false,
+  "conclusion": "Not a valid near-boundary application; no fit or conditional subset selection is used."
+}

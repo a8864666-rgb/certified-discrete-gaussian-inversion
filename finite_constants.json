@@ -1,0 +1,44 @@
+[
+  {
+    "name": "normalized_selfmap",
+    "left": "12",
+    "right": "32",
+    "strict": true
+  },
+  {
+    "name": "fattened_t_lower",
+    "left": "1/4",
+    "right": "125/384",
+    "strict": true
+  },
+  {
+    "name": "fattened_s_lower",
+    "left": "1/8",
+    "right": "17/112",
+    "strict": true
+  },
+  {
+    "name": "fattened_t_upper",
+    "left": "385/128",
+    "right": "4",
+    "strict": true
+  },
+  {
+    "name": "fattened_s_upper",
+    "left": "9/16",
+    "right": "1",
+    "strict": true
+  },
+  {
+    "name": "accepted_step_cap",
+    "left": "1443/655360",
+    "right": "1",
+    "strict": true
+  },
+  {
+    "name": "output_error_margin",
+    "left": "1/4",
+    "right": "1",
+    "strict": true
+  }
+]

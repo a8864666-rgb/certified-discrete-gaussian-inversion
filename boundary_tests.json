@@ -1,0 +1,42 @@
+{
+  "stdlib_only_solver": true,
+  "low_bit_boundary_cases": [
+    {
+      "r": "1/4",
+      "h": 13,
+      "bits": 1,
+      "radius_target_pass": true
+    },
+    {
+      "r": "1/4",
+      "h": 2048,
+      "bits": 1,
+      "radius_target_pass": true
+    },
+    {
+      "r": "1/2",
+      "h": 13,
+      "bits": 1,
+      "radius_target_pass": true
+    },
+    {
+      "r": "1/2",
+      "h": 2048,
+      "bits": 1,
+      "radius_target_pass": true
+    },
+    {
+      "r": "3/4",
+      "h": 13,
+      "bits": 1,
+      "radius_target_pass": true
+    },
+    {
+      "r": "3/4",
+      "h": 2048,
+      "bits": 1,
+      "radius_target_pass": true
+    }
+  ],
+  "invalid_inputs_rejected": 6
+}

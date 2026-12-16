@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Preparation candidate. Cite the final archived release and its DOI once published."
+title: "Certified Discrete Gaussian Moment Inversion: Code and Certificates"
+type: software
+version: "1.0.0-rc.1"
+authors:
+  - family-names: "Lâu"
+    given-names: "Thiat-uí"
+    affiliation: "Independent Researcher, Taiwan"
+    orcid: "https://orcid.org/0009-0001-1233-701X"
+repository-code: "https://github.com/a8864666-rgb/certified-discrete-gaussian-inversion"
+abstract: "Exact-rational certificates, verified interval inversion and reproducible synthetic application studies near the discrete-Gaussian minimum-variance boundary."
+keywords:
+  - discrete Gaussian
+  - verified numerics
+  - interval arithmetic
+  - moment inversion

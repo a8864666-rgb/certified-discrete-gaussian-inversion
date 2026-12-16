@@ -1,0 +1,42 @@
+[
+  {
+    "file": "audit_extensions.py",
+    "status": "modified in audit"
+  },
+  {
+    "file": "deep_checks.py",
+    "status": "new audit module"
+  },
+  {
+    "file": "independent_math_audit.py",
+    "status": "new audit module"
+  },
+  {
+    "file": "interface_audit.py",
+    "status": "new audit module"
+  },
+  {
+    "file": "preset_solver.py",
+    "status": "modified in audit"
+  },
+  {
+    "file": "rational_io.py",
+    "status": "new audit module"
+  },
+  {
+    "file": "run_all.py",
+    "status": "modified in audit"
+  },
+  {
+    "file": "run_audit.py",
+    "status": "new audit module"
+  },
+  {
+    "file": "run_preset.py",
+    "status": "modified in audit"
+  },
+  {
+    "file": "uncertain_inputs.py",
+    "status": "modified in audit"
+  }
+]
