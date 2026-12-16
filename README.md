@@ -2,7 +2,7 @@
 
 Code, exact-rational certificates, interval solvers, independent checkers and numerical outputs for **Certified Moment Inversion for Univariate Discrete Gaussians Near the Minimum-Variance Boundary**, by Thiat-uí Lâu (Independent Researcher, Taiwan).
 
-**Status:** private repository preparation. This package has not created a GitHub Release or a Zenodo DOI. A software license is still to be selected by the author before public release. The citation metadata therefore identifies a preparation candidate, not the final archived version.
+**Status:** Version 1.0.0 is being prepared for release. The software is licensed under the MIT License. A Zenodo DOI will be added after the release has been archived.
 
 ## Reproduction
 
@@ -43,7 +43,7 @@ python source/plot_applications.py
 - `results/`: supplied numerical outputs; commands can regenerate them. Timing values depend on hardware.
 - `audit_results/`: additional independent audit outputs.
 - `manuscript/application_checks.pdf`: application figure, also the output location for optional plotting. The manuscript itself is not distributed in this preparation package.
-- `CITATION.cff`: author and preparation-version metadata. A DOI will be added after archiving the final release.
+- `CITATION.cff`: author, version and license metadata. A DOI will be added after archiving the release.
 - `REPOSITORY_PROVENANCE.json`: hashes linking the copied programs/data to the submitted supplementary archive.
 - `SHA256SUMS`: hashes of the repository files as delivered, excluding itself.
 
@@ -55,6 +55,6 @@ The original uniform inverse region is `1/4 <= r <= 3/4`, `0 < delta <= 2^-13`. 
 
 ## License and citation
 
-License selection is pending; this preparation package does not add an open-source license. Keep the repository private until the publication files and licensing have been finalized. Before a `v1.0.0` release, update the preparation version in `CITATION.cff` and then add the DOI issued for the archived release.
+This software is licensed under the [MIT License](LICENSE). Please cite the version used in your work. The version-specific Zenodo DOI will be added after archiving.
 
 Author ORCID: https://orcid.org/0009-0001-1233-701X
